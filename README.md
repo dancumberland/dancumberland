@@ -1,12 +1,13 @@
-- 👋 Hi, I’m @dancumberland
-- 👷 Product and marketing consultant
-- 💻 Former SaaS studio founder
-- 🏡 Buying STRs and LTRs
-- 🎓 MA in psychology, culture, & theology
-- 📚 Avid reader and health and fitness optimizer
-- 👨‍👩‍👧‍👦 3x dad & 1x husband
-- 🔥 Now fire starter
-- 📧 Find me on X: @dancumberland
+👋 Hi, I’m @dancumberland
+🧠 Helping founders build AI systems at scale
+🤖 AI strategy at http://dancumberlandlabs.com
+🏠 6x Founder (2 exits)
+🎓 MA in psychology & theology
+📚 Avid reader and health and fitness optimizer
+⛪ Former pastor → 🔥 fire starter
+👨‍👩‍👧‍👦 3x dad & 1x husband
+🏋️‍♂️ CrossFit + fitness optimizer
+📧 Find me on LinkedIn: in/dancumberland/
 
 <!---
 dancumberland/dancumberland is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
