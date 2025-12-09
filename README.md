@@ -1,13 +1,13 @@
-👋 Hi, I’m @dancumberland
-🧠 Helping founders build AI systems at scale
-🤖 AI strategy at http://dancumberlandlabs.com
-🏠 6x Founder (2 exits)
-🎓 MA in psychology & theology
-📚 Avid reader and health and fitness optimizer
-⛪ Former pastor → 🔥 fire starter
-👨‍👩‍👧‍👦 3x dad & 1x husband
-🏋️‍♂️ CrossFit + fitness optimizer
-📧 Find me on LinkedIn: in/dancumberland/
+👋 Hi, I’m @dancumberland <br>
+🧠 Helping founders build AI systems at scale<br>
+🤖 AI strategy at http://dancumberlandlabs.com<br>
+🏠 6x Founder (2 exits)<br>
+🎓 MA in psychology & theology<br>
+📚 Avid reader and health and fitness optimizer<br>
+⛪ Former pastor → 🔥 fire starter<br>
+👨‍👩‍👧‍👦 3x dad & 1x husband<br>
+🏋️‍♂️ CrossFit + fitness optimizer<br>
+📧 Find me on LinkedIn: https://www.linkedin.com/in/dancumberland/<br>
 
 <!---
 dancumberland/dancumberland is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
